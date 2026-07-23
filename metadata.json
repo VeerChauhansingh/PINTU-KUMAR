@@ -1,0 +1,6 @@
+{
+  "name": "Smart AI Reminder System",
+  "description": "Powerful voice & AI-driven reminder platform with natural language extraction, full-screen alarm, sound & vibration alerts, categories, calendar view, home screen widgets, offline sync, and AI Assistant query.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
